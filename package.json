@@ -1,0 +1,23 @@
+{
+  "name": "billing-agent",
+  "version": "1.0.0",
+  "description": "Tool-using Claude agent for e-invoicing back-office work, with human approval for side effects and a scenario-based eval.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "chat": "node src/cli.ts",
+    "eval": "node src/eval.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
